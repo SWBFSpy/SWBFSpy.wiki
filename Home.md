@@ -1,1 +1,1 @@
-Welcome to the SWBFSpy wiki!
+Welcome to the SWBFSpy wiki! This is under construction. Visit our official community website to learn more http://info.SWBFSpy.org
